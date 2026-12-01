@@ -45,3 +45,70 @@ button {
     border-radius: 4px;
     cursor: pointer;
 }
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 0 20px;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+a {
+    display: inline-block;
+    color: #5b5bd6;
+    text-decoration: underline;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 16px;
+}
+
+h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-bottom: 16px;
+    background-color: white;
+}
+
+input:focus {
+    outline: none;
+    border-color: #5b5bd6;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #5b5bd6;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #4848b8;
+}
